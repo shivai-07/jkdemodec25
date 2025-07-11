@@ -1,12 +1,12 @@
-Started on Jul 11, 2025, 7:04:00 AM
+Started on Jul 11, 2025, 7:21:00 AM
 Using strategy: Default
-[poll] Last Built Revision: Revision 03df67aeee07fa96c3bd8660b8f69fb1221fbd29 (refs/remotes/origin/master)
+[poll] Last Built Revision: Revision ebd2ef8a8deaaa6a00be04710753af442d3bf0a3 (refs/remotes/origin/master)
 The recommended git tool is: NONE
 No credentials specified
  > git --version # timeout=10
  > git --version # 'git version 2.30.2'
  > git ls-remote -h -- https://github.com/vasuvespag/jenkins-example.git # timeout=10
 Found 1 remote heads on https://github.com/vasuvespag/jenkins-example.git
-[poll] Latest remote head revision on refs/heads/master is: 03df67aeee07fa96c3bd8660b8f69fb1221fbd29 - already built by 1
-Done. Took 0.5 sec
+[poll] Latest remote head revision on refs/heads/master is: ebd2ef8a8deaaa6a00be04710753af442d3bf0a3 - already built by 3
+Done. Took 0.6 sec
 No changes
