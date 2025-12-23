@@ -22,4 +22,9 @@ public class AppTest
     {
        System.out.println("******************Sample Testing Demo2***********************");
     }
+    @Test
+    public void test3()
+    {
+       System.out.println("******************Sample Testing Demo3***********************");
+    }
 }
