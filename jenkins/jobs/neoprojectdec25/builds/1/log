@@ -11,18 +11,18 @@ Fetching upstream changes from https://github.com/shivai-07/jkdemodec25.git
  > git --version # 'git version 2.30.2'
  > git fetch --tags --force --progress -- https://github.com/shivai-07/jkdemodec25.git +refs/heads/*:refs/remotes/origin/* # timeout=10
  > git rev-parse refs/remotes/origin/main^{commit} # timeout=10
-Checking out Revision 65dd072c183c74b019e90d3177a9645d5813c327 (refs/remotes/origin/main)
+Checking out Revision f78b43eb9bd85f03839a3ac4820fd58e7b61519d (refs/remotes/origin/main)
  > git config core.sparsecheckout # timeout=10
- > git checkout -f 65dd072c183c74b019e90d3177a9645d5813c327 # timeout=10
-Commit message: "Auto-save-commit-23/12/2025--12:49:58"
+ > git checkout -f f78b43eb9bd85f03839a3ac4820fd58e7b61519d # timeout=10
+Commit message: "new test case created"
 First time build. Skipping changelog.
 [neoprojectdec25] $ mvn clean test
 [[1;34mINFO[m] Scanning for projects...
 [[1;34mINFO[m] [1m------------------------------------------------------------------------[m
 [[1;34mINFO[m] [1;31mBUILD FAILURE[m
 [[1;34mINFO[m] [1m------------------------------------------------------------------------[m
-[[1;34mINFO[m] Total time:  0.077 s
-[[1;34mINFO[m] Finished at: 2025-12-23T07:40:06Z
+[[1;34mINFO[m] Total time:  0.075 s
+[[1;34mINFO[m] Finished at: 2025-12-23T07:49:06Z
 [[1;34mINFO[m] [1m------------------------------------------------------------------------[m
 [[1;31mERROR[m] The goal you specified requires a project to execute but there is no POM in this directory (/home/coder/project/workspace/jenkins/workspace/neoprojectdec25). Please verify you invoked Maven from the correct directory. -> [1m[Help 1][m
 [[1;31mERROR[m] 

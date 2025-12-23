@@ -16,7 +16,7 @@
           <string>refs/remotes/origin/main</string>
           <hudson.plugins.git.util.Build>
             <marked plugin="git-client@6.2.1">
-              <sha1>65dd072c183c74b019e90d3177a9645d5813c327</sha1>
+              <sha1>f78b43eb9bd85f03839a3ac4820fd58e7b61519d</sha1>
               <branches class="list">
                 <hudson.plugins.git.Branch>
                   <sha1 reference="../../../sha1"/>
@@ -25,7 +25,7 @@
               </branches>
             </marked>
             <revision reference="../marked"/>
-            <hudsonBuildNumber>2</hudsonBuildNumber>
+            <hudsonBuildNumber>1</hudsonBuildNumber>
           </hudson.plugins.git.util.Build>
         </entry>
       </buildsByBranchName>
@@ -36,11 +36,11 @@
     </hudson.plugins.git.util.BuildData>
     <hudson.scm.SCMRevisionState_-None/>
   </actions>
-  <queueId>3</queueId>
-  <timestamp>1766475605492</timestamp>
-  <startTime>1766475605496</startTime>
+  <queueId>5</queueId>
+  <timestamp>1766476145519</timestamp>
+  <startTime>1766476145523</startTime>
   <result>FAILURE</result>
-  <duration>1329</duration>
+  <duration>1225</duration>
   <charset>UTF-8</charset>
   <keepLog>false</keepLog>
   <builtOn></builtOn>
