@@ -13,8 +13,8 @@ public class AppTest
      * Rigorous Test :-)
      */
     @Test
-    public void shouldAnswerWithTrue()
+    public void test1()
     {
-        assertTrue( true );
+       System.out.println("******************Sample Testing Demo***********************");
     }
 }
